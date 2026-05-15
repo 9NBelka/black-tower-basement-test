@@ -13,6 +13,19 @@
   }
 }
 
+@media (max-width: 576px) {
+  .ourTeam {
+    background-image: url('/images/our-team-background.png');
+    background-repeat: no-repeat;
+    background-size: cover;
+    & .ourTeamBackground {
+      display: none;
+      width: 100%;
+      height: 100%;
+    }
+  }
+}
+
 .container {
   width: 65vw;
   margin: 0 auto;
