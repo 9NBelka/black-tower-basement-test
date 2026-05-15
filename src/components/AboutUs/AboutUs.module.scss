@@ -1,0 +1,228 @@
+.aboutUs {
+  width: 100%;
+  overflow: hidden;
+  background: rgba(23, 23, 23, 1);
+  padding: 5vw 0vw;
+}
+
+@media (max-width: 576px) {
+  .aboutUs {
+    padding: 8vw 0vw;
+  }
+}
+
+.container {
+  width: 85vw;
+  margin: 0 auto;
+  position: relative;
+}
+
+@media (max-width: 576px) {
+  .container {
+    width: 90vw;
+  }
+}
+
+.mainBlock {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+@media (max-width: 1024px) {
+  .mainBlock {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+  }
+}
+
+.leftSide {
+  display: flex;
+  flex-direction: column;
+  width: 35%;
+  position: relative;
+
+  .titleContainer {
+    position: relative;
+    display: flex;
+    & img {
+      position: absolute;
+      top: 0.58vw;
+      left: -2.5vw;
+      width: 30vw;
+      z-index: 0;
+    }
+
+    .title {
+      font-size: 4vw;
+      color: var(--color-white);
+      font-family: var(--font-DrukCyr);
+      font-weight: var(--font-weight-smallStrong);
+      line-height: var(--font-lineh-small);
+      text-transform: uppercase;
+      z-index: 2;
+    }
+  }
+
+  .desc {
+    font-size: 1vw;
+    color: var(--color-white);
+    font-family: var(--font-Montserrat);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--font-lineh-normal);
+    width: 65%;
+    margin-top: 1.5vw;
+  }
+
+  & .logoAboutUsBlock {
+    position: absolute;
+    bottom: 1.75vw;
+    left: 0.5vw;
+    width: 16vw;
+    & .logoAboutUs {
+      display: flex;
+      width: 100%;
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .leftSide {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    position: relative;
+
+    .titleContainer {
+      & img {
+        position: absolute;
+        top: 0.85vw;
+        left: -4vw;
+        width: 55vw;
+        z-index: 0;
+      }
+
+      .title {
+        font-size: 7vw;
+      }
+    }
+
+    .desc {
+      font-size: 2vw;
+      width: 100%;
+      margin-top: 3vw;
+    }
+
+    & .logoAboutUsBlock {
+      display: none;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .leftSide {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    position: relative;
+
+    .titleContainer {
+      & img {
+        position: absolute;
+        top: 1.3vw;
+        left: -6vw;
+        width: 90vw;
+        z-index: 0;
+      }
+
+      .title {
+        font-size: 10vw;
+      }
+    }
+
+    .desc {
+      font-size: 3.6vw;
+      width: 100%;
+      margin-top: 4vw;
+    }
+  }
+}
+
+.rightSide {
+  display: flex;
+  flex-direction: column;
+  width: 65%;
+
+  & .photoUpBlock {
+    display: flex;
+    flex-direction: row;
+    gap: 2.5vw;
+    margin-left: 12vw;
+
+    & .photoUpBlockImg {
+      width: 20vw;
+    }
+  }
+
+  & .photoDownBlock {
+    display: flex;
+    flex-direction: row;
+    gap: 2.5vw;
+
+    & .photoDownBlockImg {
+      width: 20vw;
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .rightSide {
+    width: 100%;
+    margin-top: 3vw;
+
+    & .photoUpBlock {
+      gap: 5vw;
+      margin-left: 12vw;
+
+      & .photoUpBlockImg {
+        width: 34vw;
+      }
+    }
+
+    & .photoDownBlock {
+      gap: 5vw;
+
+      & .photoDownBlockImg {
+        width: 34vw;
+      }
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .rightSide {
+    width: 100%;
+    gap: 4vw;
+    margin-top: 5vw;
+
+    & .photoUpBlock {
+      justify-content: space-between;
+      gap: 0vw;
+      margin-left: 0vw;
+
+      & .photoUpBlockImg {
+        width: 43vw;
+      }
+    }
+
+    & .photoDownBlock {
+      justify-content: space-between;
+      gap: 0vw;
+
+      & .photoDownBlockImg {
+        width: 43vw;
+      }
+    }
+  }
+}

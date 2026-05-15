@@ -1,0 +1,198 @@
+/* DrukCyr Bold */
+@font-face {
+  font-family: 'DrukCyr';
+  src:
+    url('/fonts/DrukCyr/DrukCyr-Bold.woff2') format('woff2'),
+    url('/fonts/DrukCyr/DrukCyr-Bold.woff') format('woff'),
+    url('/fonts/DrukCyr/DrukCyr-Bold.ttf') format('truetype');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* DrukCyr Bold Italic */
+@font-face {
+  font-family: 'DrukCyr';
+  src:
+    url('/fonts/DrukCyr/DrukCyr-BoldItalic.woff2') format('woff2'),
+    url('/fonts/DrukCyr/DrukCyr-BoldItalic.woff') format('woff'),
+    url('/fonts/DrukCyr/DrukCyr-BoldItalic.ttf') format('truetype');
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* DrukCyr Heavy */
+@font-face {
+  font-family: 'DrukCyr';
+  src:
+    url('/fonts/DrukCyr/DrukCyr-Heavy.woff2') format('woff2'),
+    url('/fonts/DrukCyr/DrukCyr-Heavy.woff') format('woff'),
+    url('/fonts/DrukCyr/DrukCyr-Heavy.ttf') format('truetype');
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* DrukCyr Heavy Italic */
+@font-face {
+  font-family: 'DrukCyr';
+  src:
+    url('/fonts/DrukCyr/DrukCyr-HeavyItalic.woff2') format('woff2'),
+    url('/fonts/DrukCyr/DrukCyr-HeavyItalic.woff') format('woff'),
+    url('/fonts/DrukCyr/DrukCyr-HeavyItalic.ttf') format('truetype');
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* DrukCyr Medium */
+@font-face {
+  font-family: 'DrukCyr';
+  src:
+    url('/fonts/DrukCyr/DrukCyr-Medium.woff2') format('woff2'),
+    url('/fonts/DrukCyr/DrukCyr-Medium.woff') format('woff'),
+    url('/fonts/DrukCyr/DrukCyr-Medium.ttf') format('truetype');
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* DrukCyr Medium Italic */
+@font-face {
+  font-family: 'DrukCyr';
+  src:
+    url('/fonts/DrukCyr/DrukCyr-MediumItalic.woff2') format('woff2'),
+    url('/fonts/DrukCyr/DrukCyr-MediumItalic.woff') format('woff'),
+    url('/fonts/DrukCyr/DrukCyr-MediumItalic.ttf') format('truetype');
+  font-weight: 500;
+  font-style: italic;
+  font-display: swap;
+}
+
+/* DrukCyr Super (800) */
+@font-face {
+  font-family: 'DrukCyr';
+  src:
+    url('/fonts/DrukCyr/DrukCyr-Super.woff2') format('woff2'),
+    url('/fonts/DrukCyr/DrukCyr-Super.woff') format('woff'),
+    url('/fonts/DrukCyr/DrukCyr-Super.ttf') format('truetype');
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* DrukCyr Super Italic */
+@font-face {
+  font-family: 'DrukCyr';
+  src:
+    url('/fonts/DrukCyr/DrukCyr-SuperItalic.woff2') format('woff2'),
+    url('/fonts/DrukCyr/DrukCyr-SuperItalic.woff') format('woff'),
+    url('/fonts/DrukCyr/DrukCyr-SuperItalic.ttf') format('truetype');
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Montserrat';
+  src: url('/fonts/Montserrat/Montserrat-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'Inter';
+  src: url('/fonts/Inter/Inter-VariableFont_opsz_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  width: 100%;
+  background-color: rgba(10, 10, 10, 1);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+  padding: 0;
+  font-weight: normal;
+}
+
+a {
+  text-decoration: none;
+}
+
+p {
+  margin: 0;
+}
+
+:root {
+  --font-DrukCyr: 'DrukCyr';
+  --font-Montserrat: 'Montserrat';
+  --font-Inter: 'Inter';
+  --font-lineh-small: 1em;
+  --font-lineh-small2: 1.2em;
+  --font-lineh-normal: 1.4em;
+  --font-lineh-normal-another: 1.6em;
+  --font-lineh-big: 1.7em;
+
+  --font-weight-thing: 300;
+  --font-weight-regular: 400;
+  --font-weight-smallStrong: 500;
+  --font-weight-strong: 600;
+  --font-weight-bold: 700;
+  --font-weight-superBold: 800;
+  --font-weight-black: 900;
+
+  --color-white: white;
+  --color-black: black;
+  --color-blue: rgba(59, 130, 246, 1);
+}
+
+/* Chrome */
+::-webkit-scrollbar {
+  width: 0.25vw;
+}
+
+@media (max-width: 576px) {
+  ::-webkit-scrollbar {
+    width: 0.05vw;
+  }
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 102, 60, 1);
+  border-radius: 1000vw;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(55, 85, 51, 1);
+}
+
+/* Firefox */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: rgba(0, 102, 60, 1) transparent;
+}

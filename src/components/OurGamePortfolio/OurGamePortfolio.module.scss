@@ -1,0 +1,429 @@
+.ourGamePortfolio {
+  width: 100%;
+  overflow: hidden;
+  background: rgba(16, 20, 13, 1);
+  padding: 5vw 0vw;
+}
+
+@media (max-width: 576px) {
+  .ourGamePortfolio {
+    padding: 8vw 0vw;
+  }
+}
+
+.container {
+  width: 65vw;
+  margin: 0 auto;
+  position: relative;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    width: 85vw;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    width: 90vw;
+  }
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+
+  & .title {
+    font-size: 4vw;
+    color: var(--color-white);
+    font-family: var(--font-DrukCyr);
+    font-weight: var(--font-weight-smallStrong);
+    line-height: var(--font-lineh-small);
+    z-index: 2;
+  }
+
+  & .desc {
+    font-size: 1vw;
+    color: var(--color-white);
+    font-family: var(--font-Montserrat);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--font-lineh-normal);
+    width: 65%;
+    margin-top: 1.5vw;
+  }
+}
+
+@media (max-width: 1024px) {
+  .header {
+    & .title {
+      font-size: 7vw;
+    }
+
+    & .desc {
+      font-size: 2vw;
+      width: 100%;
+      margin-top: 3vw;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .header {
+    & .title {
+      font-size: 10vw;
+    }
+
+    & .desc {
+      font-size: 3.6vw;
+      margin-top: 4vw;
+    }
+  }
+}
+
+.cards {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1vw;
+  margin-top: 2vw;
+
+  & .card {
+    display: flex;
+    flex-direction: column;
+    width: 49%;
+    border-radius: 1vw;
+    background: rgba(24, 42, 15, 1);
+    border: 0.1vw solid rgba(53, 85, 51, 1);
+    position: relative;
+    transition: 0.2s ease-in-out;
+
+    &:hover {
+      transform: translateY(-0.2vw);
+    }
+
+    & .imageBlock {
+      width: 100%;
+      border-radius: 1vw;
+
+      & img {
+        width: 100%;
+        border-top-left-radius: 1vw;
+        border-top-right-radius: 1vw;
+      }
+    }
+
+    & .cardContent {
+      display: flex;
+      flex-direction: column;
+      padding: 1.5vw 1.5vw;
+
+      & .genreAndPlatformblock {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 1vw;
+        margin-left: 0.75vw;
+
+        & .genre {
+          font-size: 0.75vw;
+          color: rgba(6, 214, 160, 1);
+          font-family: var(--font-Inter);
+          font-weight: var(--font-weight-strong);
+          line-height: var(--font-lineh-small2);
+        }
+
+        & .platform {
+          font-size: 0.75vw;
+          color: rgba(203, 213, 225, 1);
+          font-family: var(--font-Inter);
+          font-weight: var(--font-weight-regular);
+          line-height: var(--font-lineh-small2);
+        }
+      }
+
+      & .gameName {
+        font-size: 1vw;
+        color: rgba(248, 250, 252, 1);
+        font-family: var(--font-Inter);
+        font-weight: var(--font-weight-bold);
+        line-height: var(--font-lineh-normal);
+        margin-top: 1vw;
+      }
+
+      & .gameDesc {
+        font-size: 0.85vw;
+        color: rgba(203, 213, 225, 1);
+        font-family: var(--font-Inter);
+        font-weight: var(--font-weight-thing);
+        line-height: var(--font-lineh-normal);
+        margin-top: 0.5vw;
+      }
+
+      & .statsAndButton {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        margin-top: 1vw;
+
+        & .statsBlock {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          gap: 0.25vw;
+
+          & .stats {
+            font-size: 0.85vw;
+            color: rgba(203, 213, 225, 1);
+            font-family: var(--font-Inter);
+            font-weight: var(--font-weight-thing);
+            line-height: var(--font-lineh-normal);
+          }
+
+          & .statsIcon {
+            width: 1.1vw;
+            height: 1.1vw;
+            color: rgba(203, 213, 225, 1);
+          }
+        }
+
+        & .linkToDetails {
+          display: flex;
+          flex-direction: row;
+          align-items: center;
+          font-size: 0.85vw;
+          color: rgba(6, 214, 160, 1);
+          font-family: var(--font-Inter);
+          font-weight: var(--font-weight-strong);
+          line-height: var(--font-lineh-small2);
+          gap: 0.3vw;
+          transition: 0.2s ease-in-out;
+
+          &:hover {
+            opacity: 0.7;
+          }
+
+          & .starIcon {
+            width: 0.7vw;
+            height: 0.7vw;
+            color: rgba(6, 214, 160, 1);
+          }
+        }
+      }
+    }
+    & .ratingBlock {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      position: absolute;
+      top: 1.25vw;
+      right: 1.75vw;
+      gap: 0.3vw;
+
+      & .starIcon {
+        width: 0.9vw;
+        height: 0.9vw;
+        color: rgba(245, 158, 11, 1);
+      }
+
+      & .starText {
+        font-size: 0.9vw;
+        color: rgba(248, 250, 252, 1);
+        font-family: var(--font-Inter);
+        font-weight: var(--font-weight-thing);
+        line-height: var(--font-lineh-normal);
+      }
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .cards {
+    gap: 2vw;
+    margin-top: 3vw;
+
+    & .card {
+      display: flex;
+      flex-direction: column;
+      width: 48.75%;
+      border-radius: 1.5vw;
+      position: relative;
+      transition: 0.2s ease-in-out;
+
+      &:hover {
+        transform: translateY(-0vw);
+      }
+
+      & .imageBlock {
+        border-radius: 1.5vw;
+
+        & img {
+          border-top-left-radius: 1.5vw;
+          border-top-right-radius: 1.5vw;
+        }
+      }
+
+      & .cardContent {
+        padding: 2vw 2vw;
+
+        & .genreAndPlatformblock {
+          gap: 1vw;
+          margin-left: 1vw;
+
+          & .genre {
+            font-size: 1.6vw;
+          }
+
+          & .platform {
+            font-size: 1.6vw;
+          }
+        }
+
+        & .gameName {
+          font-size: 2.2vw;
+          margin-top: 1.5vw;
+        }
+
+        & .gameDesc {
+          font-size: 1.8vw;
+          margin-top: 1vw;
+        }
+
+        & .statsAndButton {
+          margin-top: 2vw;
+
+          & .statsBlock {
+            gap: 0.75vw;
+
+            & .stats {
+              font-size: 1.8vw;
+            }
+
+            & .statsIcon {
+              width: 2.5vw;
+              height: 2.5vw;
+            }
+          }
+
+          & .linkToDetails {
+            font-size: 1.8vw;
+            gap: 0.75vw;
+
+            & .starIcon {
+              width: 2.5vw;
+              height: 2.5vw;
+            }
+          }
+        }
+      }
+      & .ratingBlock {
+        top: 2vw;
+        right: 2.75vw;
+        gap: 1vw;
+
+        & .starIcon {
+          width: 1.75vw;
+          height: 1.75vw;
+        }
+
+        & .starText {
+          font-size: 1.8vw;
+          line-height: var(--font-lineh-small);
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .cards {
+    gap: 5vw;
+    margin-top: 5vw;
+
+    & .card {
+      display: flex;
+      flex-direction: column;
+      width: 100%;
+      border-radius: 2vw;
+      position: relative;
+      transition: 0.2s ease-in-out;
+
+      & .imageBlock {
+        border-radius: 1.5vw;
+
+        & img {
+          border-top-left-radius: 2vw;
+          border-top-right-radius: 2vw;
+        }
+      }
+
+      & .cardContent {
+        padding: 3vw 4vw;
+
+        & .genreAndPlatformblock {
+          gap: 3vw;
+          margin-left: 3vw;
+
+          & .genre {
+            font-size: 3vw;
+          }
+
+          & .platform {
+            font-size: 3vw;
+          }
+        }
+
+        & .gameName {
+          font-size: 4.4vw;
+          margin-top: 2vw;
+        }
+
+        & .gameDesc {
+          font-size: 3.6vw;
+          margin-top: 1.5vw;
+        }
+
+        & .statsAndButton {
+          margin-top: 3vw;
+
+          & .statsBlock {
+            gap: 1.5vw;
+
+            & .stats {
+              font-size: 3.6vw;
+            }
+
+            & .statsIcon {
+              width: 5vw;
+              height: 5vw;
+            }
+          }
+
+          & .linkToDetails {
+            font-size: 3.6vw;
+            gap: 1.5vw;
+
+            & .starIcon {
+              width: 5vw;
+              height: 5vw;
+            }
+          }
+        }
+      }
+      & .ratingBlock {
+        top: 3.5vw;
+        right: 4vw;
+        gap: 1.5vw;
+
+        & .starIcon {
+          width: 4vw;
+          height: 4vw;
+        }
+
+        & .starText {
+          font-size: 3.6vw;
+        }
+      }
+    }
+  }
+}

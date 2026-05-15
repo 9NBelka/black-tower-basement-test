@@ -1,0 +1,495 @@
+.ourTeam {
+  width: 100%;
+  overflow: hidden;
+  background: rgba(15, 42, 19, 1);
+
+  position: relative;
+
+  & .ourTeamBackground {
+    // padding: 5vw 0vw;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+  }
+}
+
+.container {
+  width: 65vw;
+  margin: 0 auto;
+  position: relative;
+  padding: 5vw 0vw;
+}
+
+@media (max-width: 576px) {
+  .container {
+    padding: 8vw 0vw;
+  }
+}
+
+@media (max-width: 1024px) {
+  .container {
+    width: 85vw;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    width: 90vw;
+  }
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+
+  & .title {
+    font-size: 4vw;
+    color: var(--color-white);
+    font-family: var(--font-DrukCyr);
+    font-weight: var(--font-weight-smallStrong);
+    line-height: var(--font-lineh-small);
+    z-index: 2;
+  }
+
+  & .desc {
+    font-size: 0.85vw;
+    color: rgba(203, 213, 225, 1);
+    font-family: var(--font-Montserrat);
+    font-weight: var(--font-weight-regular);
+    line-height: var(--font-lineh-normal);
+    width: 60%;
+    margin-top: 1.5vw;
+  }
+}
+
+@media (max-width: 1024px) {
+  .header {
+    & .title {
+      font-size: 7vw;
+    }
+
+    & .desc {
+      font-size: 2vw;
+      width: 100%;
+      margin-top: 3vw;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .header {
+    & .title {
+      font-size: 10vw;
+    }
+
+    & .desc {
+      font-size: 3.6vw;
+      margin-top: 4vw;
+    }
+  }
+}
+
+.cards {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1.2vw;
+  margin-top: 2vw;
+
+  & .card {
+    display: flex;
+    flex-direction: column;
+    width: 23.6%;
+    border-radius: 0.4vw;
+    background: rgba(30, 59, 30, 1);
+    border: 0.1vw solid rgba(55, 85, 51, 1);
+    position: relative;
+    transition: 0.2s ease-in-out;
+
+    &:hover {
+      transform: translateY(-0.2vw);
+    }
+
+    & .imageBlock {
+      width: 100%;
+      position: relative;
+
+      & img {
+        width: 100%;
+        border-top-left-radius: 0.4vw;
+        border-top-right-radius: 0.4vw;
+      }
+
+      & .heroGradient {
+        position: absolute;
+        inset: 0;
+        background: linear-gradient(
+          to top,
+          rgba(30, 59, 30, 1) 0%,
+          rgba(30, 59, 30, 0.5) 30%,
+          rgba(30, 59, 30, 0) 50%
+        );
+        z-index: 2;
+        pointer-events: none;
+      }
+    }
+
+    & .cardContent {
+      display: flex;
+      flex-direction: column;
+      padding: 1vw 1.2vw;
+
+      & .name {
+        font-size: 1vw;
+        color: rgba(248, 250, 252, 1);
+        font-family: var(--font-Inter);
+        font-weight: var(--font-weight-bold);
+        line-height: var(--font-lineh-normal);
+      }
+
+      & .jobTitle {
+        font-size: 0.8vw;
+        color: rgba(6, 214, 160, 1);
+        font-family: var(--font-Inter);
+        font-weight: var(--font-weight-strong);
+        line-height: var(--font-lineh-small2);
+      }
+
+      & .statsBlock {
+        display: flex;
+        flex-direction: row;
+        align-items: center;
+        gap: 0.3vw;
+        margin-top: 0.7vw;
+
+        & .statsTimes {
+          font-size: 0.75vw;
+          color: rgba(203, 213, 225, 1);
+          font-family: var(--font-Inter);
+          font-weight: var(--font-weight-thing);
+          line-height: var(--font-lineh-normal);
+        }
+
+        & .statsTimesIcon {
+          width: 0.75vw;
+          height: 0.75vw;
+          color: rgba(203, 213, 225, 1);
+        }
+      }
+
+      & .teammateDesc {
+        font-size: 0.75vw;
+        color: rgba(203, 213, 225, 1);
+        font-family: var(--font-Inter);
+        font-weight: var(--font-weight-thing);
+        line-height: var(--font-lineh-normal);
+        margin-top: 0.7vw;
+      }
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .cards {
+    gap: 2vw;
+    margin-top: 3vw;
+
+    & .card {
+      display: flex;
+      flex-direction: column;
+      width: 48.75%;
+      border-radius: 1.5vw;
+      position: relative;
+      transition: 0.2s ease-in-out;
+
+      &:hover {
+        transform: translateY(-0vw);
+      }
+
+      & .imageBlock {
+        border-radius: 1.5vw;
+
+        & img {
+          border-top-left-radius: 1.5vw;
+          border-top-right-radius: 1.5vw;
+        }
+
+        & .heroGradient {
+          background: linear-gradient(
+            to top,
+            rgba(30, 59, 30, 1) 0%,
+            rgba(30, 59, 30, 0.5) 20%,
+            rgba(30, 59, 30, 0) 50%
+          );
+        }
+      }
+
+      & .cardContent {
+        padding: 2vw 2vw;
+
+        & .name {
+          font-size: 2.2vw;
+          margin-top: 1.5vw;
+        }
+
+        & .jobTitle {
+          font-size: 1.8vw;
+          margin-top: 0.25vw;
+        }
+
+        & .statsBlock {
+          gap: 1vw;
+          margin-top: 1.25vw;
+
+          & .statsTimes {
+            font-size: 1.8vw;
+          }
+
+          & .statsTimesIcon {
+            width: 1.8vw;
+            height: 1.8vw;
+          }
+        }
+
+        & .teammateDesc {
+          font-size: 1.8vw;
+          margin-top: 1.25vw;
+        }
+      }
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .cards {
+    gap: 5vw;
+    margin-top: 5vw;
+    justify-content: center;
+
+    & .card {
+      display: flex;
+      flex-direction: column;
+      width: 80%;
+      border-radius: 2vw;
+      position: relative;
+      transition: 0.2s ease-in-out;
+
+      &:hover {
+        transform: translateY(-0vw);
+      }
+
+      & .imageBlock {
+        border-radius: 2vw;
+
+        & img {
+          border-top-left-radius: 2vw;
+          border-top-right-radius: 2vw;
+        }
+
+        & .heroGradient {
+          background: linear-gradient(
+            to top,
+            rgba(30, 59, 30, 1) 0%,
+            rgba(30, 59, 30, 0.5) 20%,
+            rgba(30, 59, 30, 0) 50%
+          );
+        }
+      }
+
+      & .cardContent {
+        padding: 3vw 4vw;
+
+        & .name {
+          font-size: 4.4vw;
+          margin-top: 3vw;
+        }
+
+        & .jobTitle {
+          font-size: 3.6vw;
+          margin-top: 0.5vw;
+        }
+
+        & .statsBlock {
+          gap: 1.5vw;
+          margin-top: 2vw;
+
+          & .statsTimes {
+            font-size: 3.6vw;
+          }
+
+          & .statsTimesIcon {
+            width: 3vw;
+            height: 3vw;
+          }
+        }
+
+        & .teammateDesc {
+          font-size: 3.6vw;
+          margin-top: 2vw;
+        }
+      }
+    }
+  }
+}
+
+.badgesBlock {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  gap: 1.2vw;
+  margin-top: 2vw;
+
+  & .badge {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 1.2vw 1.2vw;
+    width: 33.6%;
+    border-radius: 0.4vw;
+    background: rgba(30, 59, 30, 0.2);
+    border: 0.1vw solid rgba(55, 85, 51, 1);
+    backdrop-filter: blur(1vw) saturate(80%);
+    position: relative;
+    transition: 0.2s ease-in-out;
+
+    &:hover {
+      backdrop-filter: blur(1vw) saturate(50%);
+      transform: translateY(-0.2vw);
+    }
+
+    & .iconsBlock {
+      display: flex;
+      flex-direction: row;
+      flex-wrap: wrap;
+      gap: 1.2vw;
+      margin-top: 0.75vw;
+    }
+
+    & .badgeTitle {
+      font-size: 1.1vw;
+      color: rgba(248, 250, 252, 1);
+      font-family: var(--font-Inter);
+      font-weight: var(--font-weight-bold);
+      line-height: var(--font-lineh-small);
+      margin-top: 0.75vw;
+    }
+
+    & .badgeDesc {
+      font-size: 0.75vw;
+      color: rgba(203, 213, 225, 1);
+      font-family: var(--font-Inter);
+      font-weight: var(--font-weight-thing);
+      line-height: var(--font-lineh-small);
+      margin-top: 0.75vw;
+    }
+
+    & .badgeIcon {
+      width: 1.1vw;
+      height: 1.1vw;
+      color: rgba(248, 250, 252, 1);
+    }
+
+    & .badgeStatsIcon {
+      width: 1.4vw;
+      height: 1.4vw;
+      color: rgba(81, 175, 30, 1);
+
+      &.lightBlue {
+        color: rgba(6, 214, 160, 1);
+      }
+
+      &.lightGreen {
+        color: rgba(16, 185, 129, 1);
+      }
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .badgesBlock {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 2vw;
+    margin-top: 2vw;
+
+    & .badge {
+      padding: 2.5vw 1.2vw;
+      width: 48.75%;
+      border-radius: 1.5vw;
+      backdrop-filter: blur(1vw) saturate(80%);
+
+      &:hover {
+        backdrop-filter: blur(1vw) saturate(50%);
+        transform: translateY(0vw);
+      }
+
+      & .iconsBlock {
+        gap: 1.2vw;
+        margin-top: 2vw;
+      }
+
+      & .badgeTitle {
+        font-size: 2.8vw;
+        margin-top: 2vw;
+      }
+
+      & .badgeDesc {
+        font-size: 1.8vw;
+        margin-top: 2vw;
+      }
+
+      & .badgeIcon {
+        width: 2vw;
+        height: 2vw;
+      }
+
+      & .badgeStatsIcon {
+        width: 3vw;
+        height: 3vw;
+      }
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .badgesBlock {
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 3vw;
+    margin-top: 5vw;
+
+    & .badge {
+      padding: 4vw 4vw;
+      width: 80%;
+      border-radius: 2vw;
+      backdrop-filter: blur(1vw) saturate(80%);
+
+      & .iconsBlock {
+        gap: 4vw;
+        margin-top: 3.5vw;
+      }
+
+      & .badgeTitle {
+        font-size: 5vw;
+        margin-top: 3.5vw;
+      }
+
+      & .badgeDesc {
+        font-size: 3.6vw;
+        margin-top: 3.5vw;
+      }
+
+      & .badgeIcon {
+        width: 5vw;
+        height: 5vw;
+      }
+
+      & .badgeStatsIcon {
+        width: 6vw;
+        height: 6vw;
+      }
+    }
+  }
+}
