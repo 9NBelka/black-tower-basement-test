@@ -1,4 +1,5 @@
 import AboutUs from '../../components/AboutUs/AboutUs';
+import Contacts from '../../components/Contacts/Contacts';
 import Footer from '../../components/Footer/Footer';
 import Header from '../../components/Header/Header';
 import HeroScreen from '../../components/HeroScreen/HeroScreen';
@@ -16,13 +17,13 @@ export default function BlackTowerBasement() {
       title: 'Games',
       linkToPage: 'ourGames',
     },
-    {
-      title: 'Our Team',
-      linkToPage: 'ourTeam',
-    },
+    // {
+    //   title: 'Our Team',
+    //   linkToPage: 'ourTeam',
+    // },
     {
       title: 'Contact',
-      linkToPage: 'contact',
+      linkToPage: 'contacts',
     },
   ];
 
@@ -32,7 +33,8 @@ export default function BlackTowerBasement() {
       <HeroScreen />
       <AboutUs />
       <OurGamePortfolio />
-      <OurTeam />
+      <Contacts />
+      {/* <OurTeam /> */}
       <Footer onHeaderTextLinks={onFooterAndHeaderTextLinksMain} />
     </div>
   );

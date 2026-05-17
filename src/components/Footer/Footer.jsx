@@ -81,7 +81,7 @@ const Footer = ({ onHeaderTextLinks }) => {
                 target='_blank'>
                 <LuTwitter className={styles.socialLinkIcon} />
               </a>
-              <a
+              {/* <a
                 href='https://www.instagram.com/azr.yug/'
                 className={styles.socialLink}
                 target='_blank'>
@@ -92,12 +92,12 @@ const Footer = ({ onHeaderTextLinks }) => {
                 className={styles.socialLink}
                 target='_blank'>
                 <LuYoutube className={styles.socialLinkIcon} />
-              </a>
+              </a> */}
             </div>
           </div>
 
           {/* Services */}
-          <div className={styles.services}>
+          {/* <div className={styles.services}>
             <h4 className={styles.sectionTitle}>Services</h4>
             <ul className={styles.serviceList}>
               {services.map((service, index) => (
@@ -108,7 +108,7 @@ const Footer = ({ onHeaderTextLinks }) => {
                 </li>
               ))}
             </ul>
-          </div>
+          </div> */}
 
           <div className={styles.services}>
             <h4 className={styles.sectionTitle}>Company</h4>
@@ -125,7 +125,7 @@ const Footer = ({ onHeaderTextLinks }) => {
             </ul>
           </div>
 
-          <div className={styles.services}>
+          {/* <div className={styles.services}>
             <h4 className={styles.sectionTitle}>Resources</h4>
             <ul className={styles.serviceList}>
               {resources.map((resource, index) => (
@@ -136,7 +136,7 @@ const Footer = ({ onHeaderTextLinks }) => {
                 </li>
               ))}
             </ul>
-          </div>
+          </div> */}
         </div>
 
         {/* Bottom Bar */}
@@ -144,14 +144,14 @@ const Footer = ({ onHeaderTextLinks }) => {
           <p className={styles.copyright}>
             &copy; {currentYear} Black Tower Basement. All rights reserved.
           </p>
-          <div className={styles.bottomLinks}>
+          {/* <div className={styles.bottomLinks}>
             <Link to='/privacy-policy' className={styles.bottomLink} target='_blank'>
               Privacy Policy
             </Link>
             <Link to='/terms-of-use' className={styles.bottomLink} target='_blank'>
               Terms of Service
             </Link>
-          </div>
+          </div> */}
         </div>
       </div>
     </footer>

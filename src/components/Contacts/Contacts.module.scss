@@ -1,0 +1,192 @@
+.contacts {
+  width: 100%;
+  overflow: hidden;
+  background: rgba(23, 23, 23, 1);
+  padding: 5vw 0vw;
+}
+
+@media (max-width: 576px) {
+  .contacts {
+    padding: 8vw 0vw;
+  }
+}
+
+.container {
+  width: 65vw;
+  margin: 0 auto;
+  position: relative;
+}
+
+@media (max-width: 1024px) {
+  .container {
+    width: 85vw;
+  }
+}
+
+@media (max-width: 576px) {
+  .container {
+    width: 90vw;
+  }
+}
+
+.mainBlock {
+  display: flex;
+  flex-direction: column;
+}
+
+.titleContainer {
+  position: relative;
+  display: flex;
+
+  & img {
+    position: absolute;
+    top: 0.58vw;
+    left: -2.5vw;
+    width: 30vw;
+    z-index: 0;
+  }
+
+  .title {
+    font-size: 4vw;
+    color: var(--color-white);
+    font-family: var(--font-DrukCyr);
+    font-weight: var(--font-weight-smallStrong);
+    line-height: var(--font-lineh-small);
+    text-transform: uppercase;
+    z-index: 2;
+  }
+}
+
+@media (max-width: 1024px) {
+  .titleContainer {
+    & img {
+      position: absolute;
+      top: 0.85vw;
+      left: -4vw;
+      width: 55vw;
+      z-index: 0;
+    }
+
+    .title {
+      font-size: 7vw;
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .titleContainer {
+    & img {
+      position: absolute;
+      top: 1.3vw;
+      left: -6vw;
+      width: 90vw;
+      z-index: 0;
+    }
+
+    .title {
+      font-size: 10vw;
+    }
+  }
+}
+
+.mailAndDescMain {
+  display: flex;
+  flex-direction: column;
+  margin-top: 3vw;
+  gap: 1vw;
+  .mailAndDesc {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.3vw;
+
+    .iconAndTextBlock {
+      display: flex;
+      flex-direction: row;
+      align-items: center;
+      gap: 0.5vw;
+
+      & .icon {
+        width: 0.9vw;
+        height: 0.9vw;
+        color: rgba(248, 250, 252, 1);
+      }
+
+      & .textMail {
+        font-size: 0.85vw;
+        color: rgba(248, 250, 252, 1);
+        font-family: var(--font-Inter);
+        font-weight: var(--font-weight-regular);
+        line-height: var(--font-lineh-small2);
+        letter-spacing: 0.1vw;
+      }
+    }
+
+    & .desc {
+      font-size: 0.65vw;
+      color: rgba(248, 250, 252, 0.493);
+      font-family: var(--font-Inter);
+      font-weight: var(--font-weight-regular);
+      line-height: var(--font-lineh-small2);
+      letter-spacing: 0.05vw;
+    }
+  }
+}
+
+@media (max-width: 1024px) {
+  .mailAndDescMain {
+    margin-top: 5vw;
+    gap: 3vw;
+    .mailAndDesc {
+      gap: 0.5vw;
+
+      .iconAndTextBlock {
+        gap: 1vw;
+
+        & .icon {
+          width: 2vw;
+          height: 2vw;
+        }
+
+        & .textMail {
+          font-size: 1.8vw;
+          letter-spacing: 0.1vw;
+        }
+      }
+
+      & .desc {
+        font-size: 1.65vw;
+        letter-spacing: 0.05vw;
+      }
+    }
+  }
+}
+
+@media (max-width: 576px) {
+  .mailAndDescMain {
+    margin-top: 8vw;
+    gap: 5vw;
+    .mailAndDesc {
+      gap: 0.75vw;
+
+      .iconAndTextBlock {
+        gap: 1.5vw;
+
+        & .icon {
+          width: 3.5vw;
+          height: 3.5vw;
+        }
+
+        & .textMail {
+          font-size: 3.6vw;
+          letter-spacing: 0.1vw;
+        }
+      }
+
+      & .desc {
+        font-size: 3.4vw;
+        letter-spacing: 0.05vw;
+      }
+    }
+  }
+}

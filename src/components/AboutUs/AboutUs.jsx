@@ -24,12 +24,20 @@ export default function AboutUs() {
           </div>
           <div className={styles.rightSide}>
             <div className={styles.photoUpBlock}>
-              <img src='/images/aboutUs-alex.jpg' alt='alex' className={styles.photoUpBlockImg} />
-              <img src='/images/aboutUs-alex.jpg' alt='alex' className={styles.photoUpBlockImg} />
+              <img src='/images/about-us-one.png' alt='alex' className={styles.photoUpBlockImg} />
+              <img src='/images/about-us-two.png' alt='alex' className={styles.photoUpBlockImg} />
             </div>
             <div className={styles.photoDownBlock}>
-              <img src='/images/aboutUs-alex.jpg' alt='alex' className={styles.photoDownBlockImg} />
-              <img src='/images/aboutUs-alex.jpg' alt='alex' className={styles.photoDownBlockImg} />
+              <img
+                src='/images/about-us-three.png'
+                alt='alex'
+                className={styles.photoDownBlockImg}
+              />
+              <img
+                src='/images/about-us-four.png'
+                alt='alex'
+                className={styles.photoDownBlockImg}
+              />
             </div>
           </div>
         </div>
