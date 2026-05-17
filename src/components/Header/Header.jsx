@@ -42,7 +42,7 @@ export default function Header({ onHeaderTextLinks }) {
             ))}
           </nav>
 
-          <a href='#'>
+          <a href='https://x.com/BlackTowerCrew' target='_blank'>
             <BsTwitterX className={styles.iconTwitter} />
           </a>
 

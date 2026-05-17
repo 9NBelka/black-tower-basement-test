@@ -11,8 +11,9 @@ export default function AboutUs() {
               <h3 className={styles.title}>BLACK TOWER BASEMENT</h3>
             </div>
             <p className={styles.desc}>
-              Indie studio. Released Greedventory - ironic RPG with unique challenging
-              mouse'n'keyboard combat served in detailed pixelart.
+              Black Tower Basement is an independent game studio based in Warsaw, Poland. We build
+              mechanics-driven games with a strong sense of mood and explore strange ideas through
+              experimental prototypes.
             </p>
             <div className={styles.logoAboutUsBlock}>
               <img

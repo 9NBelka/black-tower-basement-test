@@ -1,7 +1,7 @@
 import { FaMapMarkerAlt, FaPhone, FaClock, FaEnvelope } from 'react-icons/fa';
 import styles from './Footer.module.scss';
 import { useState } from 'react';
-import { BsFacebook, BsInstagram, BsTelegram } from 'react-icons/bs';
+import { BsFacebook, BsInstagram, BsTelegram, BsTwitterX } from 'react-icons/bs';
 import { Link } from 'react-router-dom';
 import { LuGithub, LuLinkedin, LuTwitter, LuYoutube } from 'react-icons/lu';
 
@@ -64,22 +64,19 @@ const Footer = ({ onHeaderTextLinks }) => {
               </div>
               <h3 className={styles.logoText}>Black Tower Basement</h3>
             </div>
-            <p className={styles.companyDescription}>
+            {/* <p className={styles.companyDescription}>
               Professional Unity game development studio specializing in mobile, PC, and VR/AR
               experiences. Transform your game vision into reality with our expert team.
-            </p>
+            </p> */}
             <div className={styles.socialLinks}>
               <a
-                href='https://www.facebook.com/azr.yug/'
+                href='https://www.linkedin.com/company/black-tower-basement'
                 className={styles.socialLink}
                 target='_blank'>
                 <LuLinkedin className={styles.socialLinkIcon} />
               </a>
-              <a
-                href='https://www.instagram.com/azr.yug/'
-                className={styles.socialLink}
-                target='_blank'>
-                <LuTwitter className={styles.socialLinkIcon} />
+              <a href='https://x.com/BlackTowerCrew' className={styles.socialLink} target='_blank'>
+                <BsTwitterX className={styles.socialLinkIcon} />
               </a>
               {/* <a
                 href='https://www.instagram.com/azr.yug/'

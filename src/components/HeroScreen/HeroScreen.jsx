@@ -25,8 +25,8 @@ const slides = [
       'The legendary medieval strategy adventure has returned – enhanced for a new generation of knights. Conquer provinces, raise armies, storm castles, and influence the balance of power through bold strategy and action moments.',
     description2: '',
     bgImage: 'images/hero-slide-defender.png',
-    award1: '/images/devPlay-one.png',
-    award2: '/images/devPlay-two.png',
+    award1: '',
+    award2: '',
     linkToSteam:
       'https://store.steampowered.com/app/4208140/Defender_of_the_Crown_The_Legend_Returns/',
   },
@@ -90,14 +90,20 @@ export default function HeroScreen() {
           <p className={styles.heroDesc}>{slide.description1}</p>
           {slide.description2 && <p className={styles.heroDesc}>{slide.description2}</p>}
 
-          <div className={styles.heroAwards}>
-            <img className={styles.heroAwardImg} src={slide.award1} alt='Best Innovation Winner' />
-            <img
-              className={styles.heroAwardImg}
-              src={slide.award2}
-              alt='Best Game of The Show Winner'
-            />
-          </div>
+          {slide.award2 && (
+            <div className={styles.heroAwards}>
+              <img
+                className={styles.heroAwardImg}
+                src={slide.award1}
+                alt='Best Innovation Winner'
+              />
+              <img
+                className={styles.heroAwardImg}
+                src={slide.award2}
+                alt='Best Game of The Show Winner'
+              />
+            </div>
+          )}
 
           <a href={slide.linkToSteam} className={styles.heroCta} target='_blank'>
             <FaSteam className={styles.statsIcon} />

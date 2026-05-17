@@ -71,13 +71,13 @@
     font-family: var(--font-Montserrat);
     font-weight: var(--font-weight-regular);
     line-height: var(--font-lineh-normal);
-    width: 65%;
+    width: 100%;
     margin-top: 1.5vw;
   }
 
   & .logoAboutUsBlock {
     position: absolute;
-    bottom: 1.75vw;
+    bottom: 0.5vw;
     left: 0.5vw;
     width: 16vw;
     & .logoAboutUs {
